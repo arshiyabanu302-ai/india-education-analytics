@@ -1,0 +1,34 @@
+State,MAE,RMSE,R2_Score,Validation_Observations
+Andaman and Nicobar Islands,2.934,3.668,0.828,4
+Andhra Pradesh,4.003,5.479,0.677,3
+Arunachal Pradesh,4.019,5.323,0.701,3
+Assam,1.802,1.88,0.943,3
+Bihar,4.367,5.677,0.744,4
+Chandigarh,0.292,0.302,0.978,2
+Chhattisgarh,5.223,7.64,0.755,4
+Dadra and Nagar Haveli,5.875,6.041,0.577,2
+Delhi,0.842,0.997,0.95,3
+Goa,5.771,6.87,0.344,4
+Gujarat,2.89,4.535,0.861,4
+Haryana,4.587,5.37,-0.951,2
+Jammu and Kashmir,4.717,5.339,0.164,2
+Jharkhand,4.671,5.259,0.808,4
+Karnataka,1.614,1.825,0.947,3
+Kerala,5.614,7.481,-0.714,4
+Lakshadweep,9.268,11.498,-0.75,4
+Madhya Pradesh,4.161,5.716,0.8,4
+Maharashtra,2.467,2.631,0.929,4
+Manipur,3.535,3.892,0.86,4
+Meghalaya,4.051,4.552,0.806,3
+Mizoram,6.815,7.876,0.596,4
+Nagaland,4.052,4.996,0.774,4
+Odisha,6.984,7.807,0.722,4
+Puducherry,3.948,4.648,-0.049,3
+Punjab,3.059,4.275,-0.933,2
+Rajasthan,5.132,7.845,0.723,4
+Sikkim,6.822,6.824,-0.175,2
+Tamil Nadu,1.432,1.515,0.956,3
+Tripura,1.924,2.244,0.958,3
+Uttar Pradesh,5.235,6.243,0.789,4
+Uttarakhand,4.909,5.446,0.814,4
+West Bengal,2.051,2.291,0.953,4
